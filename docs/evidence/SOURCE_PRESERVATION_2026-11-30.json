@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30",
+  "repository": "firmware-esp32-s3-workshop",
+  "base": "c701f3f86025a5a153c9f7a1573eb2a6f99fd31a",
+  "scope": "Historical source preservation only; not verified release acceptance",
+  "ownerAuthorization": "User approved GitHub synchronization on 2026-11-30",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "originalSha256": "602d1705610791be5db44b171477242fa775d2f338765d1299e70f0ae6a45ae7",
+      "snapshotSha256": "3f506a74cb05cef4d04815a0aef851af96a6bddde86fa10c440b2a6fb8a62c7f"
+    }
+  ],
+  "excludedGeneratedOrBinary": [],
+  "checks": "Source hashes and LF normalization only; fresh runtime/native/Mac checks pending",
+  "noHardwareOperations": true,
+  "noCiChanges": true
+}
